@@ -1,0 +1,101 @@
+doctor_id,name,specialization,city,hospital,in_person_fee,online_fee
+D001,Dr Hiba Mirza,Neurologist,Faisalabad,National Hospital,4065,2422
+D002,Dr Zainab Farah,Endocrinologist,Rawalpindi,Jinnah Hospital,2894,1564
+D003,Dr Amjad Siddiqui,Endocrinologist,Lahore,Shaukat Khanum,2443,1112
+D004,Dr Bilal Hussain,Gynecologist,Islamabad,Shaukat Khanum,3098,1730
+D005,Dr Hana Shah,General Practitioner,Multan,Mayo Hospital,4376,1758
+D006,Dr Mona Amin,Ophthalmologist,Sialkot,Mayo Hospital,2138,1807
+D007,Dr Layla Noor,Ophthalmologist,Islamabad,Bahria Hospital,3994,1668
+D008,Dr Muhammad Mirza,Psychiatrist,Sialkot,Pakistan Institute of Medical Sciences,2384,1866
+D009,Dr Noor Shah,Nephrologist,Karachi,Mayo Hospital,4966,2085
+D010,Dr Karim Mirza,Cardiologist,Peshawar,Pakistan Institute of Medical Sciences,4079,2098
+D011,Dr Muhammad Hassan,Rheumatologist,Sukkur,Ziauddin Hospital,3237,1736
+D012,Dr Omar Malik,Dermatologist,Faisalabad,Ittefaq Hospital,3207,2185
+D013,Dr Karim Nasir,Endocrinologist,Lahore,Services Hospital,3802,2193
+D014,Dr Muhammad Nasir,Rheumatologist,Karachi,Ittefaq Hospital,4501,2313
+D015,Dr Ibrahim Shah,General Practitioner,Sukkur,Aga Khan University Hospital,3377,1822
+D016,Dr Ali Farah,Pulmonologist,Sukkur,PIMS Hospital,1760,825
+D017,Dr Karim Qureshi,Neurologist,Faisalabad,Civil Hospital,3925,1920
+D018,Dr Hiba Ali,Ophthalmologist,Gujranwala,Ittefaq Hospital,2765,1839
+D019,Dr Zainab Mirza,Neurologist,Quetta,PIMS Hospital,2714,1143
+D020,Dr Karim Qureshi,Gynecologist,Peshawar,Civil Hospital,2874,1294
+D021,Dr Hana Hussain,Pediatrician,Multan,Ziauddin Hospital,4469,2280
+D022,Dr Aisha Mirza,Endocrinologist,Sukkur,Ziauddin Hospital,4492,1309
+D023,Dr Mona Noor,Pediatrician,Lahore,United Hospital,3535,1263
+D024,Dr Hiba Rashid,Urologist,Hyderabad,Services Hospital,3216,1681
+D025,Dr Amjad Raza,Nephrologist,Rawalpindi,Liaquat National Hospital,3828,950
+D026,Dr Mona Amin,Rheumatologist,Islamabad,Aga Khan University Hospital,1670,1724
+D027,Dr Sara Nasir,Gynecologist,Quetta,Liaquat National Hospital,2646,1794
+D028,Dr Hana Qureshi,Pediatrician,Islamabad,Ziauddin Hospital,2526,1950
+D029,Dr Omar Khan,Pediatrician,Faisalabad,Doctors Hospital,2051,2102
+D030,Dr Zainab Siddiqui,Gynecologist,Quetta,United Hospital,3466,2357
+D031,Dr Aisha Khan,Cardiologist,Hyderabad,Services Hospital,4527,1645
+D032,Dr Hiba Amin,Cardiologist,Peshawar,Bahria Hospital,3256,2323
+D033,Dr Sara Noor,General Practitioner,Hyderabad,Liaquat National Hospital,2609,1716
+D034,Dr Ali Ali,Rheumatologist,Peshawar,Pakistan Institute of Medical Sciences,3370,1969
+D035,Dr Khalid Raza,Orthopedic Surgeon,Lahore,Pakistan Institute of Medical Sciences,2255,2179
+D036,Dr Aisha Ali,Gastroenterologist,Islamabad,Services Hospital,2163,2208
+D037,Dr Leena Hussain,Psychiatrist,Quetta,Doctors Hospital,4127,870
+D038,Dr Rana Qureshi,Gastroenterologist,Hyderabad,Doctors Hospital,2044,2160
+D039,Dr Karim Siddiqui,Psychiatrist,Rawalpindi,National Hospital,3032,1972
+D040,Dr Mona Malik,Pediatrician,Quetta,Liaquat National Hospital,2203,2106
+D041,Dr Faisal Noor,Psychiatrist,Islamabad,Ittefaq Hospital,4047,1370
+D042,Dr Ibrahim Siddiqui,Orthopedic Surgeon,Sukkur,Ittefaq Hospital,4863,1398
+D043,Dr Ali Shah,ENT Specialist,Quetta,United Hospital,4149,1146
+D044,Dr Hana Amin,Cardiologist,Sukkur,Pakistan Institute of Medical Sciences,3097,1742
+D045,Dr Khalid Ali,Psychiatrist,Lahore,Jinnah Hospital,3712,1134
+D046,Dr Karim Siddiqui,Pediatrician,Karachi,National Hospital,2950,1905
+D047,Dr Ibrahim Siddiqui,Ophthalmologist,Hyderabad,Bahria Hospital,1993,1006
+D048,Dr Muhammad Ahmed,Endocrinologist,Quetta,National Hospital,2368,2096
+D049,Dr Muhammad Malik,Neurologist,Peshawar,Civil Hospital,2138,2267
+D050,Dr Faisal Siddiqui,Orthopedic Surgeon,Sialkot,Jinnah Hospital,3365,2041
+D051,Dr Leena Hassan,Nephrologist,Karachi,Jinnah Hospital,3999,1291
+D052,Dr Tariq Hussain,Neurologist,Multan,Pakistan Institute of Medical Sciences,3902,2207
+D053,Dr Noor Hassan,Ophthalmologist,Faisalabad,Ittefaq Hospital,2794,1202
+D054,Dr Ibrahim Malik,Ophthalmologist,Gujranwala,Civil Hospital,4919,2025
+D055,Dr Khalid Nasir,Rheumatologist,Sukkur,National Hospital,1983,1200
+D056,Dr Amjad Farah,ENT Specialist,Islamabad,Civil Hospital,4438,1329
+D057,Dr Muhammad Malik,Cardiologist,Islamabad,Holy Family Hospital,3556,2268
+D058,Dr Tariq Mirza,Pediatrician,Islamabad,Services Hospital,3696,1161
+D059,Dr Sara Qureshi,Nephrologist,Rawalpindi,Bahria Hospital,4451,1961
+D060,Dr Rana Amin,Orthopedic Surgeon,Peshawar,Doctors Hospital,2157,1417
+D061,Dr Noor Amin,Pediatrician,Lahore,PIMS Hospital,4118,1802
+D062,Dr Ibrahim Shah,Orthopedic Surgeon,Karachi,Shaukat Khanum,4465,1820
+D063,Dr Rana Khan,Neurologist,Sialkot,Mayo Hospital,1745,1003
+D064,Dr Hiba Ali,General Practitioner,Sialkot,Services Hospital,2635,1869
+D065,Dr Dina Ahmed,Pulmonologist,Rawalpindi,Liaquat National Hospital,4174,1412
+D066,Dr Faisal Qureshi,Pediatrician,Hyderabad,Ziauddin Hospital,1578,2358
+D067,Dr Fatima Hassan,Psychiatrist,Peshawar,National Hospital,3956,2445
+D068,Dr Aisha Rashid,Ophthalmologist,Hyderabad,Holy Family Hospital,3625,2487
+D069,Dr Ahmed Rashid,Gynecologist,Hyderabad,Ziauddin Hospital,2245,1801
+D070,Dr Zainab Amin,Endocrinologist,Peshawar,Mayo Hospital,2278,899
+D071,Dr Ali Nasir,Neurologist,Rawalpindi,Mayo Hospital,4040,1437
+D072,Dr Amjad Rashid,Dermatologist,Sukkur,Jinnah Hospital,1875,1828
+D073,Dr Omar Amin,General Practitioner,Multan,National Hospital,4047,911
+D074,Dr Ahmed Mirza,Gastroenterologist,Multan,Pakistan Institute of Medical Sciences,1833,2474
+D075,Dr Mona Hussain,Rheumatologist,Islamabad,Jinnah Hospital,3505,1710
+D076,Dr Ali Shah,Urologist,Peshawar,Jinnah Hospital,4368,866
+D077,Dr Bilal Farah,Ophthalmologist,Islamabad,Pakistan Institute of Medical Sciences,3558,1103
+D078,Dr Ibrahim Rashid,Orthopedic Surgeon,Rawalpindi,Mayo Hospital,4635,2064
+D079,Dr Muhammad Qureshi,Endocrinologist,Quetta,Holy Family Hospital,4936,1749
+D080,Dr Omar Ali,Orthopedic Surgeon,Rawalpindi,Bahria Hospital,3020,1157
+D081,Dr Fatima Raza,Neurologist,Rawalpindi,Jinnah Hospital,2709,1919
+D082,Dr Tariq Hassan,Gastroenterologist,Hyderabad,Bahria Hospital,1706,1307
+D083,Dr Dina Shah,Nephrologist,Quetta,United Hospital,4213,2185
+D084,Dr Mona Nasir,Cardiologist,Quetta,Services Hospital,3718,867
+D085,Dr Karim Malik,Pulmonologist,Hyderabad,Aga Khan University Hospital,4650,1654
+D086,Dr Hana Shah,Pulmonologist,Faisalabad,United Hospital,3643,1212
+D087,Dr Ali Ahmed,Orthopedic Surgeon,Sukkur,United Hospital,2556,1158
+D088,Dr Bilal Noor,Endocrinologist,Gujranwala,Ittefaq Hospital,3354,1918
+D089,Dr Karim Hussain,Ophthalmologist,Faisalabad,PIMS Hospital,3544,2014
+D090,Dr Hiba Amin,Orthopedic Surgeon,Lahore,Services Hospital,3975,1649
+D091,Dr Mona Shah,ENT Specialist,Quetta,Bahria Hospital,3674,971
+D092,Dr Sara Khan,Psychiatrist,Rawalpindi,Doctors Hospital,1502,1844
+D093,Dr Ali Ahmed,General Practitioner,Sialkot,Jinnah Hospital,2459,1206
+D094,Dr Khalid Hassan,Gastroenterologist,Islamabad,Bahria Hospital,3496,1600
+D095,Dr Fatima Rashid,Neurologist,Peshawar,Aga Khan University Hospital,3296,1758
+D096,Dr Rana Amin,General Practitioner,Karachi,Doctors Hospital,3971,2486
+D097,Dr Ibrahim Hassan,Ophthalmologist,Gujranwala,Jinnah Hospital,2775,1518
+D098,Dr Bilal Shah,Neurologist,Lahore,United Hospital,1806,1956
+D099,Dr Muhammad Shah,Nephrologist,Faisalabad,Civil Hospital,3310,2478
+D100,Dr Leena Khan,Gastroenterologist,Hyderabad,Services Hospital,1711,1106
